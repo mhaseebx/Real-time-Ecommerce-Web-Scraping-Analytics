@@ -1,0 +1,1 @@
+Real-world e-commerce data intelligence project that automates product data extraction from Outfitters Pakistan, transforming live product listings into structured datasets for pricing analysis, discount tracking, category comparison, and data-driven business insights using Python.
